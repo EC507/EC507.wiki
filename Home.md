@@ -2,7 +2,7 @@ Welcome to the EC507 wiki!
 
 # Getting started:
 
-Here is a ChatGPT share link that woalks you through setting up a development environment on your local machines:
+Here is a ChatGPT share link that walks you through setting up a development environment on your local machines:
 https://chatgpt.com/share/688f0b5d-cb9c-8007-b586-0f4350c7a5d2
 
 You will find that you first need to install Python on your machine, then VSCode and then GitHub Desktop.
